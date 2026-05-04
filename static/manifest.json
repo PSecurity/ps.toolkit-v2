@@ -1,0 +1,8 @@
+{
+  "name": "PS.TOOLS",
+  "short_name": "PSTools",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#a855f7",
+  "background_color": "#0a0010"
+}
